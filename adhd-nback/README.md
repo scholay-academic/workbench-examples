@@ -27,7 +27,7 @@ The column `condition_basis` of the trial files says where a trial's condition c
 - **Use.** The data are here to show the software at work and to let the analysis be run again. They support no clinical judgement about any child. Do not try to work out who a child is, and do not join these files with other data for that purpose.
 - **Removal.** A request to take the data down, from a participant's family or from the school, can be made in an issue on this repository without giving personal details in it.
 
-The licence of the manuscript and the data is not yet stated; the software has its own licence, in its own repository.
+The manuscript, the data and the script are under CC BY 4.0 (see `LICENSE.md` at the top of this repository); the conditions under *Use* above apply whatever the licence. The software has its own licence, in its own repository.
 
 ## Trying it
 

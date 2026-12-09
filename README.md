@@ -10,7 +10,7 @@ Each sample's README says what it holds, where its data came from, what it may b
 
 ## Licence
 
-The licence of the manuscripts and the data here is not yet stated. Until it is, nothing in this repository is licensed for reuse beyond reading it and running it with the software.
+The manuscripts, data and scripts here are under [CC BY 4.0](LICENSE.md): share and adapt them with credit. Each sample's data statement still applies to its data.
 
 ## Taking something down
 

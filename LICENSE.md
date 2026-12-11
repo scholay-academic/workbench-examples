@@ -12,7 +12,7 @@ You may share and adapt the material for any purpose, provided you give appropri
 
 The author's name is withheld. Credit the material as:
 
-> Scholay Workbench examples (https://github.com/scholay-workbench/workbench-examples), CC BY 4.0.
+> Scholay Workbench examples (https://github.com/scholay-academic/workbench-examples), CC BY 4.0.
 
 and name the sample's folder, for example `adhd-nback`.
 

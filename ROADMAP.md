@@ -1,6 +1,6 @@
 # Roadmap: sample projects
 
-No dates are promised. The whole plan is in [workbench/ROADMAP.md](https://github.com/scholay-workbench/workbench/blob/main/ROADMAP.md).
+No dates are promised. The whole plan is in [workbench/ROADMAP.md](https://github.com/scholay-academic/workbench/blob/main/ROADMAP.md).
 
 ## Now
 

@@ -1,6 +1,6 @@
 # Scholay Workbench: examples
 
-Sample projects for [Scholay Workbench](https://github.com/scholay-workbench/workbench), the research-writing workbench: one library of sources, projects that draw on it, a manuscript changed only through recorded versions, and outputs built from fixed inputs.
+Sample projects for [Scholay Workbench](https://github.com/scholay-academic/workbench), the research-writing workbench: one library of sources, projects that draw on it, a manuscript changed only through recorded versions, and outputs built from fixed inputs.
 
 | Folder | What it is |
 | --- | --- |

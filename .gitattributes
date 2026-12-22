@@ -1,0 +1,3 @@
+# The data files are registered by their exact bytes: their SHA-256 digests are stated in the README and in the
+# guide. Git must hand them out as they were committed, on every system (no line-ending conversion on Windows).
+adhd-nback/data/** -text
